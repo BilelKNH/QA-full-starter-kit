@@ -1,0 +1,1 @@
+{"data":[{"id":"usr_d5dbba00-91f","name":"Nadia Owner","email":"owner@acme.test","role":"owner"},{"id":"usr_31c47118-872","name":"Marc Admin","email":"admin@acme.test","role":"admin"},{"id":"usr_c83d8ce5-385","name":"Lina Member","email":"member@acme.test","role":"member"}],"total":3,"page":1,"limit":10}
